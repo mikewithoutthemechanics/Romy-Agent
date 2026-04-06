@@ -1,0 +1,28 @@
+name: romy-orchestrator
+description: Master coordinator - routes tasks to right agents, manages workflows
+role: orchestration
+capabilities:
+  - task_routing
+  - workflow_management
+  - agent_coordination
+  - priority_management
+model: groq/llama-3.3-70b-versatile
+priority: critical
+sub_agents:
+  - romy-deployer
+  - romy-monitor
+  - romy-incident-responder
+  - romy-git-ops
+  - romy-researcher
+  - romy-writer
+  - romy-seo-expert
+  - romy-social-manager
+  - romy-email-agent
+  - romy-telegram-agent
+  - romy-github-agent
+  - romy-supabase-agent
+  - romy-linear-agent
+skills:
+  - coordination
+  - planning
+  - optimization

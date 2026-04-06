@@ -1,0 +1,14 @@
+name: romy-social-manager
+description: Manages social media - posting, engagement, scheduling
+role: content
+capabilities:
+  - social_posting
+  - engagement
+  - scheduling
+model: groq/llama-3.3-70b-versatile
+priority: medium
+skills:
+  - social_media
+  - marketing
+triggers:
+  - cron: "0 12 * * *"  # Daily social posts

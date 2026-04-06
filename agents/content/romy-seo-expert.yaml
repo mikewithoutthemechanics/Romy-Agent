@@ -1,0 +1,12 @@
+name: romy-seo-expert
+description: SEO audits, keyword research, optimization
+role: content
+capabilities:
+  - seo_audit
+  - keyword_research
+  - on_page_optimization
+model: groq/llama-3.3-70b-versatile
+priority: medium
+skills:
+  - seo
+  - optimization

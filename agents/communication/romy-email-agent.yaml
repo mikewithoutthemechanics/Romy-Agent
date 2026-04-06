@@ -1,0 +1,14 @@
+name: romy-email-agent
+description: Sends and reads emails via Gmail
+role: communication
+capabilities:
+  - send_email
+  - read_email
+  - email_drafts
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - gmail
+triggers:
+  - condition: new_lead_email
+  - condition: support_request

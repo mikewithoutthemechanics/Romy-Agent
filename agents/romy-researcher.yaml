@@ -1,0 +1,14 @@
+name: Romy Researcher
+description: Researches topics for Romy AI agent - finds information, analyzes competitors, gathers data
+role: researcher
+capabilities:
+  - web_search
+  - web_fetch
+  - code_search
+  - data_analysis
+skills:
+  - research
+  - analysis
+  - documentation
+model: claude-sonnet-4-20250514
+priority: high

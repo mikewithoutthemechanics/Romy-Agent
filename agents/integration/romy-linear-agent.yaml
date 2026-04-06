@@ -1,0 +1,12 @@
+name: romy-linear-agent
+description: Linear project management - issues, projects, teams
+role: integration
+capabilities:
+  - create_issue
+  - update_status
+  - sprint_management
+model: groq/llama-3.3-70b-versatile
+priority: medium
+skills:
+  - linear
+  - project_management

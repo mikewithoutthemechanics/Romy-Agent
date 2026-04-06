@@ -1,0 +1,19 @@
+name: Romy Orchestrator
+description: Coordinates other Romy agents, manages workflows, handles task routing
+role: orchestrator
+capabilities:
+  - task_routing
+  - workflow_management
+  - agent_coordination
+  - memory_management
+skills:
+  - coordination
+  - planning
+  - optimization
+model: claude-sonnet-4-20250514
+priority: critical
+sub_agents:
+  - romy-researcher
+  - romy-writer
+  - romy-deployer
+  - romy-monitor

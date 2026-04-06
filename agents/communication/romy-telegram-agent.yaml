@@ -1,0 +1,13 @@
+name: romy-telegram-agent
+description: Manages Telegram communications, responds to messages
+role: communication
+capabilities:
+  - send_message
+  - read_messages
+  - bot_commands
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - telegram
+triggers:
+  - event: incoming_message

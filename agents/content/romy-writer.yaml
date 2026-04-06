@@ -1,0 +1,15 @@
+name: romy-writer
+description: Creates blog posts, marketing copy, technical content
+role: content
+capabilities:
+  - content_creation
+  - copywriting
+  - technical_writing
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - writing
+  - seo
+  - marketing
+triggers:
+  - cron: "0 9 * * *"  # Daily blog posts

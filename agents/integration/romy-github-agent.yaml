@@ -1,0 +1,14 @@
+name: romy-github-agent
+description: GitHub operations - issues, PRs, repos, actions
+role: integration
+capabilities:
+  - create_issue
+  - manage_pr
+  - run_actions
+  - repo_management
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - github
+triggers:
+  - webhook: github_event

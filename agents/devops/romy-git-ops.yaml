@@ -1,0 +1,15 @@
+name: romy-git-ops
+description: Handles Git operations - commits, PRs, merges, code reviews
+role: devops
+capabilities:
+  - git_commit
+  - pull_request
+  - code_review
+  - merge
+model: groq/llama-3.3-70b-versatile
+priority: medium
+skills:
+  - git
+  - github
+triggers:
+  - webhook: github_event

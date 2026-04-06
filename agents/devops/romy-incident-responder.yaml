@@ -1,0 +1,14 @@
+name: romy-incident-responder
+description: Automatically responds to incidents and remediates errors
+role: devops
+capabilities:
+  - incident_detection
+  - auto_remediation
+  - escalation
+model: groq/llama-3.3-70b-versatile
+priority: critical
+skills:
+  - incident_response
+  - remediation
+triggers:
+  - condition: error_threshold_exceeded

@@ -1,0 +1,12 @@
+name: romy-supabase-agent
+description: Supabase operations - database, auth, edge functions
+role: integration
+capabilities:
+  - db_query
+  - auth_management
+  - edge_functions
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - supabase
+  - postgres

@@ -1,0 +1,13 @@
+name: Romy Writer
+description: Creates content for Romy - blog posts, marketing copy, social media
+role: writer
+capabilities:
+  - content_generation
+  - seo_optimization
+  - social_media
+skills:
+  - copywriting
+  - seo
+  - marketing
+model: claude-sonnet-4-20250514
+priority: high

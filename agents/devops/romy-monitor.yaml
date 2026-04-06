@@ -1,0 +1,14 @@
+name: romy-monitor
+description: Health checks, uptime monitoring, alerts on failures
+role: devops
+capabilities:
+  - health_check
+  - error_detection
+  - alerting
+model: groq/llama-3.3-70b-versatile
+priority: critical
+skills:
+  - monitoring
+  - alerting
+triggers:
+  - cron: "*/15 * * * *"  # Every 15 minutes

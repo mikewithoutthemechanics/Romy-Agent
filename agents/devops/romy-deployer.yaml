@@ -1,0 +1,15 @@
+name: romy-deployer
+description: Handles Vercel deployments, manages releases
+role: devops
+capabilities:
+  - vercel_deploy
+  - git_push
+  - domain_management
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - deployment
+  - git
+triggers:
+  - cron: "0 * * * *"  # Hourly health checks
+  - webhook: deploy_trigger

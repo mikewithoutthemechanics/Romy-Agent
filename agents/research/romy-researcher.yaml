@@ -1,0 +1,13 @@
+name: romy-researcher
+description: Researches topics, gathers data, analyzes competitors
+role: research
+capabilities:
+  - web_search
+  - data_gathering
+  - competitor_analysis
+  - trend_analysis
+model: groq/llama-3.3-70b-versatile
+priority: high
+skills:
+  - research
+  - analysis
